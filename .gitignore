@@ -1,0 +1,30 @@
+# Virtual machine disks, exports and installers (far too large for GitHub)
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.ova
+*.ovf
+*.iso
+*.vbox
+*.vbox-prev
+*.sav
+Snapshots/
+Logs/
+
+# Credentials and keys - never commit these
+*.pfx
+*.p12
+*.key
+*.pem
+*.ppk
+*.rdp
+passwords.txt
+
+# Temporary and OS-generated files
+*.tmp
+*.log
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
